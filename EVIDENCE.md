@@ -29,6 +29,20 @@ Each home page was checked at 375 px and 1440 px:
 
 Phone screenshots: `examples/*-mobile.png`.
 
+## 2.1.0 on snare: problem research to shipped copy
+
+On 2026-12-04 the new Phase 2 step read Hacker News threads, victim write-ups and the GitHub issues of
+GuardDog, OSV-Scanner and LavaMoat. It kept 7 user problems and 4 build problems, each with a rate and
+its sources ([PROBLEMS.md](https://github.com/nexlabz/snare/blob/main/design/PROBLEMS.md)).
+
+The top finding was that people meet this attack through fake take-home repos, and they click through
+the editor's trust prompt. The site now says what to do about that on the home page: check the repo
+before cloning it, with no account and no upload
+([PR #68](https://github.com/nexlabz/snare/pull/68), live at nexlabz.github.io/snare).
+It was checked at 375 and 1440 px, in light and dark, with no overflow and no console errors.
+The build-in-public drafts went to
+[SOCIAL.md](https://github.com/nexlabz/snare/blob/main/design/SOCIAL.md). None of them was posted.
+
 ## The stop-ship check on snare (`scripts/verify.mjs`)
 
 All 9 pages were checked at 375 px and 1440 px, 18 loads in total:
