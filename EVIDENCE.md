@@ -36,8 +36,8 @@ GuardDog, OSV-Scanner and LavaMoat. It kept 7 user problems and 4 build problems
 its sources ([PROBLEMS.md](https://github.com/nexlabz/snare/blob/main/design/PROBLEMS.md)).
 
 The top finding was that people meet this attack through fake take-home repos, and they click through
-the editor's trust prompt. The site now says what to do about that on the home page: check the repo
-before cloning it, with no account and no upload
+the editor's trust prompt. The site now says what to do about that on the home page: check the repo in quarantine
+before the real clone, with no account and no upload
 ([PR #68](https://github.com/nexlabz/snare/pull/68), live at nexlabz.github.io/snare).
 It was checked at 375 and 1440 px, in light and dark, with no overflow and no console errors.
 The build-in-public drafts went to
