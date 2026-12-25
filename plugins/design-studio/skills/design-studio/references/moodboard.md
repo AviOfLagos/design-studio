@@ -123,7 +123,13 @@ results and thumbnails are not enough.
   the category, or you will collect the category's default look.
 - Collect **12 to 20 references**. At least a third from outside the product's category, and at
   least three from outside the web.
-- Open each one full size. For sites, visit the live site, scroll it and note how it moves.
+- Use each site's own search, categories and tags. If a source shows nothing for this category,
+  search it with the personality words instead, then move on; list sources that gave nothing.
+- Pinterest may show a sign-in wall. Never sign in for the user. Try a web search for
+  `pinterest <query>` to reach public pins, or note it as blocked and ask the user to sign in to
+  Pinterest in the browser for next time.
+- Skim all of them, then open the 5 to 8 strongest full size. For sites, visit the live site,
+  scroll it and note how it moves.
 - Keep only what agrees with the personality. Then read the set exactly like a user's board
   (*Reading a board*): count, name values, note what is absent.
 - Write `docs/MOODBOARD.md` with every source link, and mark it at the top: **"Assembled by the

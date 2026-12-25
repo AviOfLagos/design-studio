@@ -23,6 +23,9 @@ same-origin CSS/JS served without a content hash; on desktop it scrolls with rea
 hovers the first interactive element; then it checks reduced motion. Include old URLs in the route
 list after a restructure: they must redirect, not 404.
 
+A plain static page with no server: open the file in the browser, or serve the folder with any
+static file server, and run the same checks.
+
 Then **read the images**. No script can see a layout.
 
 If you have a browser tool instead of Node, do the same by hand: resize to 375 and 1440, screenshot,

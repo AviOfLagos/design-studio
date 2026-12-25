@@ -40,6 +40,13 @@ assemble one and say so. Stop for the user only for irreversible actions, facts 
 and the single open question in Phase 3. If the user is absent, make the call, state it in the
 deliverable and continue.
 
+A thin brief is not a reason to ask. "Build me a site for my bakery" is enough: choose the audience,
+the job and the feel yourself, say what you chose in one line each, and start. Do not reply with a
+list of questions about product details, references or vibe.
+
+Never invent evidence. A reference is a page you opened, with its URL. A colour from a board is a
+value you saw. If you could not open something, say so.
+
 ## Routing
 
 | Situation | Go to |
@@ -48,11 +55,12 @@ deliverable and continue.
 | Project already has a `DESIGN.md` | Read it first and follow it. Reuse, then extend, then add new inside its rules (`assets/DESIGN.md` → *How to use this guide*). Skip Phases 0–3 unless asked to redesign. Update the guide with what you add |
 | Redesign or restyle | Phase 0, then Phase 4's content check **before** touching styles; treat the current site as a competitor |
 | "Make this look better / less generic" | Phase 0, then `references/direction.md` → *The defaults* and `references/rhythm.md` → *Common flat pages* |
-| Small component or single screen | Compact path: personality → plan → critique → build → screenshot |
+| Small component or single screen | Compact path: personality → plan → critique → build → screenshot. Design the whole component, not the one case asked for: every kind (a toast has done, info, warning, failed) and every state (`references/components.md` → *States*) |
 | Form, toast, dialog, empty or error state | `references/components.md` |
 | Illustration, product widget or 3D | `references/visuals.md` |
 | "Write a style guide" for an existing site | Read the code and the live site, then fill `assets/DESIGN.md` |
 | "What stack should this be?" | `references/architecture.md` → *The rendering question* |
+| Chart styling, or backend-only work | Not this skill. Say so in one line. For a chart, at most apply the project's existing tokens; run no phases |
 | Direction agreed, ready to build | Phase 6, then `assets/BUILD-KICKOFF.md` |
 | Built, wants it checked | Phase 7 and `scripts/verify.mjs` |
 
@@ -67,13 +75,20 @@ Design starts from references, never from nothing, and never waits.
   recurring motifs into `docs/MOODBOARD.md` (`assets/MOODBOARD.md`).
 - **Not given, but house boards are set** (a `Design Studio boards:` line in the agent's instruction
   files, or in the project's BRIEF.md or DESIGN.md): choose the boards that fit and read them.
-- **Nothing given or set:** assemble a board yourself, in this order: **darkmodedesign.com**,
+- **Nothing given or set:** write the brief and personality first (Phase 1), then assemble a board
+  yourself, in this order: **darkmodedesign.com**,
   **www.awwwards.com**, **Pinterest search**, then the other sources in the reference. Collect
   12–20 references chosen by the product's personality, read them the same way, and mark
   MOODBOARD.md as assembled by the agent.
 - In the last two cases, tell the user in **one short message** what you used, that they can send
   their own board at any time, and ask once whether they want build-in-public help
   (`references/social.md`; it only drafts, never posts). Do not wait for the reply.
+
+Assembling means opening the sites in a browser. Every reference in MOODBOARD.md has its URL and
+the concrete things taken from it: colours as values, type described precisely, how content is
+framed. A description with no source is not a reference. **With no browser tool:** say so, ask for
+screenshots in the same one message, and carry on from the personality and research alone; write
+"No mood board: no browser available" in MOODBOARD.md and do not describe sites you did not open.
 
 Method, sources, house boards and a worked example: `references/moodboard.md`.
 
@@ -82,7 +97,7 @@ Method, sources, house boards and a worked example: `references/moodboard.md`.
 ## Phase 1 — Brief and personality
 
 Read what exists: PRD, spec, deck, current site, brand assets, connected docs. If the subject isn't
-stated, propose one concrete subject, audience and job and confirm it. Fill `assets/BRIEF.md`:
+stated, choose one concrete subject, audience and job, state it and carry on; the user can correct it. Fill `assets/BRIEF.md`:
 product, audience, primary task, trust level, motion budget, constraints, success, out of scope.
 Write it before looking at competitors, so their designs don't steer it.
 
@@ -91,8 +106,6 @@ interaction and structure, not only colour: cursor, hover, scroll behaviour, pag
 pages, canvas, journey), small interactions, how much text. A maps product becomes a map you pan
 around; a vehicle-tracking product becomes a trip you follow as you scroll; a kids product talks
 less and uses big targets; a security tool reads like a field manual. `references/personality.md`.
-
-When assembling a board yourself, derive the personality first and collect with it.
 
 **Exit:** `docs/BRIEF.md` with a personality section; you can state product, user, task, motion
 budget and personality without hedging.
@@ -160,9 +173,14 @@ Tokens locked before the first component: primitive → semantic → component, 
 semantic only. One accent, typefaces from Phase 3, fluid sizes, and light/dark/system from the
 start, plus forced-colors and high-contrast. `references/design-system.md`.
 
-Then the **project's own feedback components**, in every state, before any page: button, inputs,
-select, checkbox/radio/switch, toast, dialog, tooltip, skeleton, empty and error states. A library
-may supply the behaviour, never the look. `references/components.md`.
+Then the **project's own feedback components**, in every state, before the pages that use them:
+button, inputs, select, checkbox/radio/switch, toast, dialog, tooltip, skeleton, empty and error
+states. Build the ones this project needs; skip the ones it has no use for. A library
+may supply the behaviour, never the look. Every colour, radius, shadow and spacing value in them
+comes from the project's semantic tokens: a stock utility colour or a framework's default ring
+(`border-red-500`, `ring-2`) on an error state is library styling, not design. The check: would
+this component look the same in another project that uses the same library? If yes, redesign it.
+`references/components.md`.
 
 Then write **`DESIGN.md`** at the repo root from `assets/DESIGN.md`: the style guide any later
 person or agent reads before designing, so new work fits without copying an old page or inventing a

@@ -19,8 +19,8 @@ reproducing competitors and award winners.
 
 ## Competitors
 
-Identify 5–8 direct competitors. Propose the list back to the user and ask whether any major one is
-missing or should be dropped — they know their market and it takes them ten seconds.
+Identify 5–8 direct competitors (3 is enough for a single page). List them in the proposal so the
+user can add or drop one; do not stop to ask.
 
 Extract only two things:
 
