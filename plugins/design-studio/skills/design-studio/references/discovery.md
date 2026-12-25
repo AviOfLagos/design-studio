@@ -1,6 +1,6 @@
 # Discovery
 
-Contents: [Intake](#intake) · [Competitors](#competitors) · [Adjacent niches](#adjacent-niches) · [Validating a reference](#validating-a-reference) · [Mining user reviews](#mining-user-reviews) · [Problem research](#problem-research)
+Contents: [Intake](#intake) · [Competitors](#competitors) · [Ideas from other industries](#ideas-from-other-industries) · [Validating a reference](#validating-a-reference) · [Mining user reviews](#mining-user-reviews) · [Problem research](#problem-research)
 
 ## Intake
 
@@ -8,7 +8,7 @@ Read everything the user has before searching for anything: PRD, spec, pitch dec
 brand assets, résumé, competitor list. Connected tools (Drive, Notion, GitHub) often hold the real
 brief. Ask for what's missing only if the user is present and the gap is load-bearing.
 
-Then write the frame — product, audience, primary task, trust posture, interaction budget tier,
+Then write the frame — product, audience, primary task, trust level, motion budget,
 personality — *before* looking at a single competitor or craft reference. Design fixation is well
 documented: exposure to examples causes designers to reproduce their features unconsciously,
 including their flaws. The frame is what you filter references through, so it has to exist first.
@@ -25,8 +25,8 @@ missing or should be dropped — they know their market and it takes them ten se
 Extract only two things:
 
 - **Conventions you must not break.** Nav position, primary flow order, form patterns, what the
-  pricing page is called. Jakob's Law: users spend most of their time on other sites, so yours
-  should work the way those do. Breaking a learned affordance costs comprehension and buys nothing.
+  pricing page is called. People spend most of their time on other sites, so yours should work
+  the way those do. Breaking a learned affordance costs comprehension and buys nothing.
 - **The category's visual default.** What everyone in this niche looks like. You need it named
   precisely so you can decide, deliberately, how far from it to sit. Going too far off costs
   credibility in conservative categories and wins attention in creative ones.
@@ -34,42 +34,37 @@ Extract only two things:
 Label the list **constraints, not inspiration**, cap the time you spend here, and do not return to
 it during ideation. Near-field examples maximise fixation and minimise novelty.
 
-## Adjacent niches
+## Ideas from other industries
 
-The uncommon step, and the one that produces the ideas competitors don't have. It's an established
-practice — design-by-analogy, grounded in structure-mapping theory and tested experimentally by Fu,
-Chan, Cagan, Kotovsky and Schunn. Their finding, in shape: distant examples raise the novelty of
-what you produce but cost you output volume, because the mapping takes work. *Uncommon* examples
-raise novelty, volume and breadth together, with no such penalty. Distant-and-uncommon is strongest.
-The practical read: **uncommonness is the cheaper lever than distance** — an unusual example from a
-moderately adjacent field beats a random pick from a very distant one.
+The uncommon step, and the one that produces ideas competitors don't have: borrow how a different
+industry solved the same kind of problem. An unusual example from a nearby field beats a random one
+from a far field.
 
-Rank candidate donor domains by:
+Pick the industries to borrow from by:
 
-1. **Isomorphic user task.** Same underlying structure, different industry. Irreversible high-stakes
-   commitment: airline booking ↔ fintech transfer ↔ insurance purchase. Comparison across options
-   with incomparable attributes: real estate ↔ B2B software ↔ hotel booking. Progressive trust:
-   dating ↔ marketplaces ↔ freelancer platforms. Dense-data monitoring: cockpits ↔ trading terminals
-   ↔ observability.
+1. **Same shape of task.** The same underlying problem in a different business. A big commitment
+   that cannot be undone: airline booking ↔ money transfer ↔ buying insurance. Comparing options
+   that differ in many ways: property ↔ business software ↔ hotels. Trust built step by step:
+   dating ↔ marketplaces ↔ freelancer platforms. Watching dense live data: cockpits ↔ trading
+   screens ↔ server monitoring.
 2. **Higher stakes than yours.** Failure costs more there, so the patterns are more refined.
-3. **Older and more competitive.** E-commerce checkout has twenty years of A/B testing behind it,
-   which is why it's the standard donor for any conversion flow.
-4. **Regulatory pressure.** Gov, healthcare and banking were forced to solve clarity problems your
-   category hasn't.
+3. **Older and more competitive.** Shop checkouts have twenty years of testing behind them, which
+   is why they are the standard source for any sign-up or payment flow.
+4. **Strict rules.** Government, healthcare and banking were forced to be clear.
 
-Then **write the structural map explicitly**:
+Then **write down what maps to what**:
 
 ```
-their entity        → our entity
-their constraint    → our constraint
-their success metric → our success metric
+their thing        → our thing
+their constraint   → our constraint
+their goal         → our goal
 ```
 
-Anything that doesn't map is surface. Copying surface is the fixation failure in its purest form.
+Anything that doesn't map is only surface, and copying surface gains nothing.
 
-**The counterweight:** apply analogy to structure, sequencing, tone, information density and
-moments of delight. Do not apply it to the location of the nav, the shape of the cart icon or form
-conventions. Novelty in the primary affordances is just cost.
+**The limit:** borrow structure, order, tone, density and moments of delight. Do not borrow where
+the navigation sits, what the cart icon looks like or how forms work. Novelty in the basic controls
+is only cost.
 
 ## Validating a reference
 
@@ -109,8 +104,8 @@ guesses.
    Capterra, TrustRadius for B2B buying criteria and switching reasons; Trustpilot for billing,
    support and trust; **Reddit and Discord for the most honest signal**, including what people
    switched *to*; public issue trackers for reproducible bugs.
-4. **Open-code first.** Code 100–150 reviews inductively, cluster into themes, freeze the codebook,
-   then classify at scale. Track an unclassified residual; above ~10% the codebook is wrong.
+4. **Find the themes first.** Read 100–150 reviews and group them into themes. Fix that list,
+   then sort the rest into it. If more than about 10% fit no theme, the list is wrong.
 5. **Tag four axes:** theme, sentiment, severity (0–4, as frequency × impact × persistence), and
    frequency. Tag lifecycle stage separately — the same complaint means different things during
    evaluation versus cancellation.
@@ -119,8 +114,8 @@ guesses.
 7. **Weight competitor 2★–3★ reviews highest.** Unmet demand from people already in-market, in their
    own words. Competitor 5★ reviews give you the table stakes you cannot omit.
 
-Pitfalls worth stating in your writeup: reviews are J-shaped by self-selection, so the mean rating
-is not the mean experience; churned users don't review, so the corpus systematically excludes the
+Pitfalls worth stating in your writeup: mostly very happy and very unhappy people write reviews, so
+the average rating is not the average experience; churned users don't review, so the corpus systematically excludes the
 people whose problems were fatal; incentivised reviews are common enough that regulators wrote rules
 about them (watch for date bursts, single-review accounts, identical phrasing, generic praise naming
 no feature); rating is not severity, so code the text rather than the star; and English-only

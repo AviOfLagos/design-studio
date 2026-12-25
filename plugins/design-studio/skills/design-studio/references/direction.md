@@ -1,6 +1,6 @@
 # Direction
 
-Contents: [The defaults](#the-defaults) · [Typography](#typography) · [Spend boldness in one place](#spend-boldness-in-one-place) · [Art direction as a system](#art-direction-as-a-system) · [Technique by technique](#technique-by-technique) · [Interaction budget](#interaction-budget) · [The proposal](#the-proposal) · [Plan, then critique](#plan-then-critique)
+Contents: [The defaults](#the-defaults) · [Typography](#typography) · [Spend boldness in one place](#spend-boldness-in-one-place) · [Art direction as a system](#art-direction-as-a-system) · [Technique by technique](#technique-by-technique) · [Motion budget](#motion-budget) · [The proposal](#the-proposal) · [Plan, then critique](#plan-then-critique)
 
 ## The defaults
 
@@ -23,7 +23,7 @@ axis is left free, don't spend that freedom on one of these.
 6. Saturated purple-to-blue mesh gradient blobs.
 7. Corporate Memphis illustration.
 
-**Template chrome** — small treatments that appear whatever the subject:
+**Small tells** — treatments that appear whatever the subject:
 
 - A tracked-out ALL-CAPS eyebrow label above every heading; all-caps labels generally.
 - Meta strings joined with middle dots: `A · B · C`.
@@ -86,7 +86,7 @@ establish depth, the accent echoed in the imagery.
 
 So: **one signature move** executed to a high standard (a photography grade, an illustration system,
 a single 3D or generative hero, a distinctive type setting, a personality-driven page model), plus
-the supporting system everything else obeys: light direction, background layer strategy, grain,
+the supporting system everything else obeys (the feedback components included, `components.md`): light direction, background layer strategy, grain,
 gradient role, image treatment rule. Restraint plus one exceptional move beats five trends at sixty
 percent.
 
@@ -113,11 +113,14 @@ should encode something about the content. If removing one loses no information,
 | Neumorphism | Rarely, never on interactive controls; it fails contrast | Any button |
 | Dark mode | Baseline expectation: light, dark and system | Dark only, or light tokens inverted with unadjusted shadows and imagery |
 
+How to make illustration, product widgets and 3D well: `visuals.md`. Where on the page the bold
+moment goes, and how the sections around it build and rest: `rhythm.md`.
+
 Two forces define current practice: flight from AI-default aesthetics toward evidence of human
 craft, and performance discipline, because visual maximalism collides with Core Web Vitals and heavy
 hero treatments are usually why a site fails them.
 
-## Interaction budget
+## Motion budget
 
 Set by product type, not preference. The more the user is thinking about their own problem, the less
 you can spend on motion. The personality (`personality.md`) decides the *kind* of motion; the budget
@@ -134,7 +137,7 @@ decides *how much*.
 | Docs / support | Near zero | Users arrive mid-problem. Scroll reveals break in-page search and anchor links |
 | Fintech / health / gov | Lowest | Motion reads as unserious, and unserious reads as untrustworthy |
 
-Values and primitives: `motion.md`.
+Values and effects: `motion.md`.
 
 ## The proposal
 
@@ -144,11 +147,13 @@ One recommendation, not a menu:
 Mood board          what it said, in three lines, and which findings became which decisions
 Personality         the sentence and its interaction rules
 Who I studied       4–6 links, one line each on the signature move
-What I'm rejecting  the pole, and why it's wrong for this brief
-DNA blend           ≈50% A's skeleton and motion, ≈30% B's content model, ≈20% C's polish
+What I'm avoiding   the look this will not be, and why it's wrong for this brief
+The mix           ≈50% A's skeleton and motion, ≈30% B's content model, ≈20% C's polish
 Typography          faces, roles, and why not the default faces
 Signature move      the one place boldness is spent + the supporting system
-Interaction budget  tier and what it permits
+Rhythm              the page score: where it builds, rests, repeats and surprises
+Visuals             per section: widget, illustration, 3D, image or none
+Motion budget       level and what it permits
 One question        whatever the mood board left genuinely open
 ```
 
@@ -163,6 +168,8 @@ Before any code, write a compact plan:
 - **Type:** faces and roles.
 - **Layout:** one-sentence prose per key screen plus ASCII wireframes; alignment rule (left, centred,
   justified) stated.
+- **Rhythm:** the section-by-section score for each key page (`rhythm.md`).
+- **Visuals:** what each section shows, and the one system for each kind (`visuals.md`).
 - **Principles:** three to five rules that make this site specific.
 
 Then review it against the brief and board **as if fresh**: run the brief through your head as a

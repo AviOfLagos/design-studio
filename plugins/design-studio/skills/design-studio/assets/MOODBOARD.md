@@ -1,9 +1,10 @@
 # Mood board — <project>
 
-> Phase 0. Written from the user's own board. Keep in the repo as `docs/MOODBOARD.md`; DIRECTION.md
-> cites its sections. If there is no board, write that here and why (user chose to proceed).
+> Phase 0. Keep in the repo as `docs/MOODBOARD.md`; DIRECTION.md cites its sections.
 
-**Source:** <URL or folder> · **Pins / images read:** <n> · **Read on:** <date>
+**Whose board:** the user's own · house boards · assembled by the agent (not the owner's own board)
+
+**Sources:** <URLs or folder; every link if assembled> · **Pins / images read:** <n> · **Read on:** <date>
 
 ## In one line
 What the board is, read as a whole. ("Industrial spec sheet.")

@@ -4,7 +4,8 @@
 
 ## Mood board
 Three lines on what `docs/MOODBOARD.md` says. Every decision below that came from it cites the
-section (`MOODBOARD §palette`). If there was no board, say so.
+section (`MOODBOARD §palette`). Say whose board it is: the user's, the house boards, or assembled
+by the agent.
 
 ## Personality
 The sentence and its interaction rules, from `docs/BRIEF.md`.
@@ -17,11 +18,11 @@ The sentence and its interaction rules, from `docs/BRIEF.md`.
 
 Apply the 3-of-6 evidence test in `references/discovery.md` before a reference earns a row.
 
-## Adjacent-niche donors
+## Ideas from other industries
 
-| Donor domain | Why isomorphic | Structural map | What we take |
+| Industry | Why its task is the same shape | What maps to what | What we take |
 |---|---|---|---|
-| | | their entity → ours; their constraint → ours | |
+| | | their thing → ours; their constraint → ours | |
 
 ## What users actually say
 
@@ -44,12 +45,12 @@ User-side problems from `references/problem-research.md`. 5–8 rows, every one 
 | | | | | | |
 
 ## Conventions we will not break
-From direct competitors. Jakob's Law constraints only.
+From direct competitors: what users already expect, such as where the navigation is and how forms work.
 
-## The pole we are rejecting
+## The look we are avoiding
 Name it and say why.
 
-## DNA blend
+## The mix
 ≈__% from A (skeleton and motion grammar) · ≈__% from B (content model and legibility) ·
 ≈__% from C (micro-interaction polish)
 
@@ -72,6 +73,32 @@ The one place boldness is spent.
 - **Accent rule** (where it may land):
 - **Radius / stroke / shadow rule:**
 
+## Rhythm
+The score for each key page (`references/rhythm.md`): sections in order, intensity 1–5, where the
+peak, the rests and the repeats fall.
+
+```
+<page>
+1  <section>   <1–5>
+```
+
+**Motif that repeats:**
+
+## Visuals
+What each section shows (`references/visuals.md`).
+
+| Page / section | Visual | Kind (widget · illustration · 3D · image · none) | Notes |
+|---|---|---|---|
+| | | | |
+
+- **Illustration system** (line, colours, shape language, perspective, detail):
+- **Icon set:**
+- **3D route and fallback** (if any):
+
+## Feedback components
+How toasts, form errors, dialogs, empty and error states look and speak here
+(`references/components.md`). One line each.
+
 ## Tokens
 
 | Role | Value | Source / notes |
@@ -84,8 +111,8 @@ The one place boldness is spent.
 
 Themes shipped: light · dark · system · `<others>`. Also handled: `forced-colors` · `prefers-contrast`.
 
-## Interaction budget
-Tier: ______. What it permits, what it forbids, and the one orchestrated moment.
+## Motion budget
+Level: ______. What it permits, what it forbids, and the one orchestrated moment.
 
 ## Plan critique
 What the first plan looked like, which parts matched the defaults list or felt generic, and what

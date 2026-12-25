@@ -9,10 +9,10 @@
 Build `<project>` from the decisions below. They are settled; do not re-litigate them. If something
 is genuinely unworkable, say so and stop rather than silently substituting.
 
-**Brief.** `<product, audience, primary task, trust posture — four sentences>`
+**Brief.** `<product, audience, primary task, trust level — four sentences>`
 
 **Mood board.** `<the one-line read and the findings → decisions table from docs/MOODBOARD.md>`.
-The board is the user's explicit instruction; it outranks your taste.
+It outranks your taste.
 
 **Personality.** `<sentence>`. Interaction rules: `<page model, cursor, hover, scroll,
 micro-interactions, target size>`.
@@ -20,6 +20,30 @@ micro-interactions, target size>`.
 **Direction.** Signature move: `<the one place boldness is spent>`. Everything else stays quiet.
 Supporting system: `<light, layers, grain, gradient role, image rule, accent rule, radius/stroke/shadow>`.
 Typography: `<faces and roles>`.
+
+**Rhythm.** Each page follows this score: sections in order with intensity 1 (quiet) to 5 (loud).
+Keep the rests quiet and the peak loud; do not even them out.
+
+```
+<paste the page scores from docs/DIRECTION.md>
+```
+
+**Visuals.** `<per section: widget, illustration, 3D, image or none>`. Illustration system:
+`<line, colours, shape language, perspective>`. Product widgets are built from the real tokens and
+components with believable data, not screenshots. Any 3D shows a still first, loads late, pauses
+off-screen and has a reduced-motion fallback.
+
+**Feedback components.** Build the project's own button, inputs, select, checkbox/radio/switch,
+toast, dialog, tooltip, skeleton, empty and error states before the pages, from the semantic tokens,
+in every state. A library may supply behaviour; never its default look. No `alert()`, no browser
+validation bubbles. Forms: validate when a field is left, re-check while it is being fixed, message
+under the field in words, focus the first error on submit, submit stays enabled. Toasts: `<position,
+duration, voice>`; undo instead of confirm where the action can be reversed.
+
+**Style guide.** When tokens and components are settled, write `DESIGN.md` at the repo root: the look
+in five rules, tokens, type, spacing, components and their files, patterns in use, visuals, motion,
+voice, and how to add new work. Add "Before any UI work, read DESIGN.md" to the project's agent
+instructions.
 
 **Do not drift into these defaults** unless listed above as chosen: cream + serif + terracotta;
 near-black + single acid accent; broadsheet hairlines; the SaaS card kit (identical rounded cards,
@@ -64,14 +88,15 @@ and how to fix it, empty states carry the action. Sentence case.
 <paste the redirect map>
 ```
 
-**Motion.** Budget tier: `<tier>`. Motion that answers the user's action is welcome when it shows
-what changed. Motion nobody asked for gets **one orchestrated moment**: `<which>`. Primitives allowed:
+**Motion.** Budget: `<level>`. Motion that answers the user's action is welcome when it shows
+what changed. Motion nobody asked for gets **one orchestrated moment**: `<which>`. Effects allowed:
 `<pick 2–3>`. Response motion ≤ 500ms; entrances 600–850ms, ease `[0.22, 1, 0.36, 1]`; springs for
 pointer response. Animate only `transform` and `opacity`. Reveals fire once and never touch headline
 copy. Under `prefers-reduced-motion`, reduce to opacity or nothing and set
 `animation-iteration-count: 1`.
 
-**Build order.** Tokens → layout shell → content model → routes → components → motion → metadata.
+**Build order.** Tokens → feedback components → layout shell → content model → routes → page components → visuals
+→ motion → metadata → `DESIGN.md`.
 Finish one route completely before starting the next.
 
 **Non-negotiable while building.**
@@ -85,7 +110,6 @@ Finish one route completely before starting the next.
   ordered headings, `lang` set, labelled inputs, intentional alt text, reduced motion honoured.
 - Focus moves to the new page on client-side navigation; modals trap focus and restore it.
 - Loading, empty and error regions are `aria-live="polite"`.
-- `strict` TypeScript; schema validation at every trust boundary.
 
 **After every milestone**, screenshot every route at **375×812 and 1440×900** in every theme and read
 the images. Check horizontal overflow (`document.documentElement.scrollWidth > innerWidth`) and the

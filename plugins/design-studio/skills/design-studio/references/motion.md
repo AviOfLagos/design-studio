@@ -1,6 +1,6 @@
 # Motion
 
-Contents: [Restraint](#restraint) · [Values](#values) · [Primitives](#primitives) · [Smooth scroll](#smooth-scroll) · [Failure modes](#failure-modes) · [Reduced motion](#reduced-motion)
+Contents: [Restraint](#restraint) · [Values](#values) · [Effects](#effects) · [Smooth scroll](#smooth-scroll) · [Failure modes](#failure-modes) · [Reduced motion](#reduced-motion)
 
 Budget comes from `direction.md`, the kind of motion from the personality (`personality.md`). This
 file is how to execute within both.
@@ -54,7 +54,7 @@ and ease-in-out both read as mechanical.
 common — a large fraction of pages animate layout properties somewhere. Anything animating layout properties will drop frames on a
 mid-tier phone.
 
-## Primitives
+## Effects
 
 A menu, not a checklist. Pick the two or three the personality and budget call for, define them
 once, and use only those. Consistency is most of what reads as designed; a site using all of these

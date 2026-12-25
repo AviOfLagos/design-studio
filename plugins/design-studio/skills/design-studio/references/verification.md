@@ -71,6 +71,11 @@ open, check:
 
 - Does it match the mood board summary and the personality? Put a board image beside it.
 - Is boldness spent in one place, or has decoration crept into every section?
+- Zoom the full-page screenshot out until text is unreadable: can you see the peak, the rests and
+  the motif returning (`rhythm.md`)? Or is it one even band?
+- Do illustrations, widgets and 3D each look like one system, lit and coloured like the site?
+- Trigger every feedback moment and screenshot it: a field error, a failed submit, a success, each
+  toast, a dialog, an empty list, a failed load, the 404. Any stock styling is a defect.
 - Any item from the defaults list that wasn't chosen on purpose?
 - Is every page within its word budget? Read it as a scanner: can you find the action in 5 seconds?
 - Remove one accessory.
@@ -91,6 +96,10 @@ open, check:
 - [ ] Contrast ≥ 4.5:1 body, ≥ 3:1 large and UI, in every theme
 - [ ] Fonts self-hosted; no layout shift on load
 - [ ] Word budgets met
+- [ ] Page rhythm matches the score in DIRECTION.md
+- [ ] Forms, toasts, dialogs, empty and error states are custom-styled and were seen working
+- [ ] 3D and heavy visuals show a still first, pause off-screen and respect reduced motion
+- [ ] `DESIGN.md` at the repo root matches what was built
 - [ ] Metadata, OG image and canonical per route; share into Slack to confirm
 - [ ] Production build succeeds
 
