@@ -1,6 +1,6 @@
 # Design system
 
-Contents: [Three layers](#three-layers) · [Colour](#colour) · [Theming](#theming) · [Type](#type) · [Layout and depth](#layout-and-depth) · [The reskin test](#the-reskin-test)
+Contents: [Three layers](#three-layers) · [Colour](#colour) · [Theming](#theming) · [Type](#type) · [Layout and depth](#layout-and-depth) · [The reskin test](#the-reskin-test) · [The style guide](#the-style-guide)
 
 ## Three layers
 
@@ -160,3 +160,11 @@ genuinely floating elements.
 When the tokens are right, changing the accent and the two ground colours reskins the entire site
 with no other edit, and adding a theme is one block of overrides. If you find yourself hunting hex
 values inside components, the token layer was incomplete — fix it then, not later.
+
+## The style guide
+
+When the tokens and the component set are settled, write `DESIGN.md` at the repo root from
+`assets/DESIGN.md`. It is the style guide: what the look is, which tokens, components and patterns
+exist, and how to add something new without repeating an old page or inventing a second style. Add
+one line to the project's agent instructions (`AGENTS.md`, `CLAUDE.md` or the equivalent): "Before
+any UI work, read DESIGN.md." Update the guide in the same change as any design change.

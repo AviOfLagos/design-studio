@@ -23,6 +23,9 @@ same-origin CSS/JS served without a content hash; on desktop it scrolls with rea
 hovers the first interactive element; then it checks reduced motion. Include old URLs in the route
 list after a restructure: they must redirect, not 404.
 
+A plain static page with no server: open the file in the browser, or serve the folder with any
+static file server, and run the same checks.
+
 Then **read the images**. No script can see a layout.
 
 If you have a browser tool instead of Node, do the same by hand: resize to 375 and 1440, screenshot,
@@ -71,6 +74,11 @@ open, check:
 
 - Does it match the mood board summary and the personality? Put a board image beside it.
 - Is boldness spent in one place, or has decoration crept into every section?
+- Zoom the full-page screenshot out until text is unreadable: can you see the peak, the rests and
+  the motif returning (`rhythm.md`)? Or is it one even band?
+- Do illustrations, widgets and 3D each look like one system, lit and coloured like the site?
+- Trigger every feedback moment and screenshot it: a field error, a failed submit, a success, each
+  toast, a dialog, an empty list, a failed load, the 404. Any stock styling is a defect.
 - Any item from the defaults list that wasn't chosen on purpose?
 - Is every page within its word budget? Read it as a scanner: can you find the action in 5 seconds?
 - Remove one accessory.
@@ -91,6 +99,10 @@ open, check:
 - [ ] Contrast ≥ 4.5:1 body, ≥ 3:1 large and UI, in every theme
 - [ ] Fonts self-hosted; no layout shift on load
 - [ ] Word budgets met
+- [ ] Page rhythm matches the score in DIRECTION.md
+- [ ] Forms, toasts, dialogs, empty and error states are custom-styled and were seen working
+- [ ] 3D and heavy visuals show a still first, pause off-screen and respect reduced motion
+- [ ] `DESIGN.md` at the repo root matches what was built
 - [ ] Metadata, OG image and canonical per route; share into Slack to confirm
 - [ ] Production build succeeds
 

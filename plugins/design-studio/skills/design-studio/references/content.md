@@ -82,6 +82,6 @@ stubs (see `architecture.md`).
   job.
 - **Real content from the start.** Build with the brief's real subject and copy. Placeholder copy
   makes a design feel as templated as default styling, and hides overflow bugs.
-- **Typographic chrome is content too.** Eyebrow labels, numbering, dividers and meta strings must
+- **Labels and markers are content too.** Eyebrow labels, numbering, dividers and meta strings must
   encode something true about the content (see the defaults list in `direction.md`). Numbered markers
   only for real sequences.

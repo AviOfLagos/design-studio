@@ -95,8 +95,7 @@ Which gates are in for v1, and which are deliberately deferred (see `assets/back
 - [ ] Accessibility WCAG 2.2 AA
 - [ ] SEO / metadata / OG / sitemap / JSON-LD
 - [ ] Error boundaries, 404, four states
-- [ ] Types strict + boundary validation
-- [ ] Security headers, authz, secrets
+- [ ] Custom feedback components: forms, toasts, dialogs, states
+- [ ] `DESIGN.md` style guide
 - [ ] Performance budgets
-- [ ] E2E on critical paths
 - [ ] Content-hashed asset URLs and redirect stubs (build hygiene)

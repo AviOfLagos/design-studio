@@ -13,12 +13,12 @@ Primary audience, and the state they arrive in. Secondary audience if it changes
 ## Primary user task
 The one thing a visitor must be able to do or understand. If there are three, rank them.
 
-## Trust posture
+## Trust level
 Does this category convert on **excitement** or on **credibility**? Fintech, health and gov convert
 on credibility; consumer, creative tools and agencies on excitement. This sets how far from category
 convention you can sit.
 
-## Interaction budget tier
+## Motion budget
 One of: portfolio/agency (highest) · marketing (high) · kids/playful (high on response, low on
 reading) · e-commerce (low-medium, asymmetric) · onboarding (medium, time-boxed) · dashboard (very
 low) · docs (near zero) · fintech/health/gov (lowest). See `references/direction.md`.
@@ -32,10 +32,11 @@ See `references/personality.md`.
 - **Interaction rules (3–5):** cursor, hover, scroll, micro-interactions, text density, target size
 
 ## Mood board
-Link to `docs/MOODBOARD.md`, or "none: user chose to proceed".
+Link to `docs/MOODBOARD.md`, and whose it is: the user's, house boards, or assembled by the agent.
+House boards for this project, if any:
 
 ## Build in public
-Yes or no, from Phase 0. If no, there is no `docs/SOCIAL.md` and it isn't raised again.
+Yes, no, or not answered yet, from Phase 0. Unless it is yes, there is no `docs/SOCIAL.md`.
 
 ## Stated style preference
 Anything the user already wants — a colour, a reference site, a mood. Record it verbatim.

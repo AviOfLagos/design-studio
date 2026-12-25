@@ -4,7 +4,8 @@ Contents: [The question](#the-question) · [What you produce](#what-you-produce)
 
 ## The question
 
-Ask once, in the same message as the mood-board ask (Phase 0), so it costs no extra round trip:
+Ask once, in the Phase 0 message (the mood-board ask, or the note saying which references you
+used), so it costs no extra round trip. Do not wait for the answer:
 
 > One more: do you want me to draft a few posts about what you're building, and point you at the
 > conversations where people are already talking about this problem? Say no and I'll stick to the
