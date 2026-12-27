@@ -68,7 +68,12 @@ value you saw. If you could not open something, say so.
 
 ## Phase 0 — Mood board
 
-Design starts from references, never from nothing, and never waits.
+Design starts from references, never from nothing.
+
+**A new site or a redesign gets its own project board, approved before any design.** Pick the
+owner's board that fits, or propose one for this project, show it, get a yes, then name 3-6 anchor
+pins and follow their layouts. Small components and fixes skip the wait.
+Details: `references/moodboard.md` -> *The project board*.
 
 - **Given** (a Pinterest board, Are.na channel, Figma file, links, screenshots): open it, scroll the
   whole thing, and extract palette, type character, framing devices, density, imagery treatment and
