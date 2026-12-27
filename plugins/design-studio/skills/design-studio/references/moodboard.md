@@ -27,6 +27,24 @@ In cases 2 and 3, say what you did in one short message and keep going:
 Add the build-in-public question to that same message (`social.md` → *The question*). Do not wait
 for a reply to either.
 
+## The project board
+
+For a new site or a redesign, the board is a deliverable the owner sees **before** any design. It
+overrides "never waits on the user" in the three cases above.
+
+1. **Start from the owner's boards.** If one clearly fits the product, propose it. If none does, or
+   the owner asks, make a new board for this project: a private Pinterest board when they asked for
+   it or agreed and are signed in, otherwise a contact sheet image with source links.
+2. **Fill it for this product, not the category's default.** 12-30 pins: some that carry the
+   personality (the product's main character or object), some that carry the layout and surface.
+   Do not let one motif take over the whole board.
+3. **Show it and ask one question:** is this the taste? Wait. Change the board, not the design,
+   until the answer is yes.
+4. **Name 3-6 anchor pins**, each tied to a part of the page (hero, cards, proof, footer). Follow
+   each pin's layout, spacing and surface closely, with the product's own words, art and brand.
+   Never copy their text, logos, characters or images.
+5. At the first screenshot, put each section beside its anchor pin and fix what drifted.
+
 ## House boards
 
 The owner's own standing collection: a Pinterest profile, Are.na channels, a folder. Look for it, in

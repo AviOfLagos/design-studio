@@ -1,6 +1,6 @@
 {
   "name": "design-studio",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Studio-grade web design from your mood board to a verified build: reads your Pinterest board (or finds references itself), gives the product a personality and each page a rhythm, designs its own forms, toasts and visuals, writes a style guide, and screenshots the result.",
   "author": { "name": "David Olatunji", "url": "https://avi.nexprove.com" },
   "license": "MIT AND Apache-2.0",
