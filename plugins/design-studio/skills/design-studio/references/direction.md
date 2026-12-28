@@ -151,6 +151,7 @@ What I'm avoiding   the look this will not be, and why it's wrong for this brief
 The mix           ≈50% A's skeleton and motion, ≈30% B's content model, ≈20% C's polish
 Typography          faces, roles, and why not the default faces
 Signature move      the one place boldness is spent + the supporting system
+Section anchors     per section: the pin it copies, what is taken, what changes
 Rhythm              the page score: where it builds, rests, repeats and surprises
 Visuals             per section: widget, illustration, 3D, image or none
 Motion budget       level and what it permits
@@ -166,15 +167,15 @@ Before any code, write a compact plan:
 
 - **Colour:** 4–6 named values with roles.
 - **Type:** faces and roles.
-- **Layout:** one-sentence prose per key screen plus ASCII wireframes; alignment rule (left, centred,
-  justified) stated.
+- **Layout:** the anchor pin for every section of each key screen (`replicate.md`), plus the
+  frame's alignment rule. A section with no anchor is not planned yet.
 - **Rhythm:** the section-by-section score for each key page (`rhythm.md`).
 - **Visuals:** what each section shows, and the one system for each kind (`visuals.md`).
 - **Principles:** three to five rules that make this site specific.
 
 Then review it against the brief and board **as if fresh**: run the brief through your head as a
-similar-but-different prompt and see if you'd land in the same place. Any part that matches the
-defaults list, or that you'd produce for any similar brief, gets revised. Say what you changed and
+similar-but-different prompt and see if you'd land in the same place. Any part with no anchor,
+any part that matches the defaults list, or that you'd produce for any similar brief, gets revised. Say what you changed and
 why. Only then build.
 
 This is the one critique before build. The second critique is visual and happens in Phase 7 with

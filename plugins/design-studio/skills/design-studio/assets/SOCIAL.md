@@ -1,6 +1,6 @@
 # Build in public — <project>
 
-> Only if the owner said yes in Phase 0. Drafts and suggestions; nothing here is posted
+> Only if the owner said yes in Phase 1. Drafts and suggestions; nothing here is posted
 > automatically. Method: `references/social.md`.
 
 ## Draft posts

@@ -4,8 +4,7 @@
 
 ## Mood board
 Three lines on what `docs/MOODBOARD.md` says. Every decision below that came from it cites the
-section (`MOODBOARD §palette`). Say whose board it is: the user's, the house boards, or assembled
-by the agent.
+section (`MOODBOARD §palette`). Say whose board it is and whether it was approved.
 
 ## Personality
 The sentence and its interaction rules, from `docs/BRIEF.md`.
@@ -72,6 +71,17 @@ The one place boldness is spent.
 - **Image treatment rule** (applied to every asset):
 - **Accent rule** (where it may land):
 - **Radius / stroke / shadow rule:**
+
+## Section anchors
+Every section of every key page copies one pin from the board (`references/replicate.md`). A row
+with no pin is not designed yet.
+
+| Page | Section | Anchor pin | Taken exactly | Changed |
+|---|---|---|---|---|
+| | | | grid, alignment, proportions, spacing, type scale, surface | colours, face, words, visual, brand |
+
+## UX principles for this product
+The three to five from `references/ux-principles.md` that matter most here, and where each applies.
 
 ## Rhythm
 The score for each key page (`references/rhythm.md`): sections in order, intensity 1–5, where the
