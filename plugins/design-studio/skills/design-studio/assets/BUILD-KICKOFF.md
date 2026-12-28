@@ -14,6 +14,15 @@ is genuinely unworkable, say so and stop rather than silently substituting.
 **Mood board.** `<the one-line read and the findings → decisions table from docs/MOODBOARD.md>`.
 It outranks your taste.
 
+**Section anchors.** Do not lay out any section from memory. Each one copies a reference: open it,
+write down its grid, alignment, proportions, spacing, type sizes and surface, and build to match.
+Only colours, typeface, words, visuals, brand and what access needs may differ. Never copy a
+reference's text, logo or images. Screenshot each section beside its anchor and fix what drifted.
+
+```
+<paste the anchor table from docs/MOODBOARD.md: page, section, link, taken, changed>
+```
+
 **Personality.** `<sentence>`. Interaction rules: `<page model, cursor, hover, scroll,
 micro-interactions, target size>`.
 

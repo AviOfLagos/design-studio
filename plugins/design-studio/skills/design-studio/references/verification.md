@@ -72,7 +72,11 @@ anchored wrong. To find what causes horizontal overflow:
 This is the second critique (the first is the plan critique in `direction.md`). With the screenshots
 open, check:
 
-- Does it match the mood board summary and the personality? Put a board image beside it.
+- Put each section beside its anchor pin at the same width. Every difference is colour, typeface,
+  words, visual, brand or an access need, or it is drift to fix (`replicate.md`).
+- Is each of the ten frame lines in BRIEF.md true of what was built?
+- Does it match the personality?
+- Walk the main task against the principles chosen in DIRECTION.md (`ux-principles.md`).
 - Is boldness spent in one place, or has decoration crept into every section?
 - Zoom the full-page screenshot out until text is unreadable: can you see the peak, the rests and
   the motif returning (`rhythm.md`)? Or is it one even band?
@@ -99,6 +103,7 @@ open, check:
 - [ ] Contrast ≥ 4.5:1 body, ≥ 3:1 large and UI, in every theme
 - [ ] Fonts self-hosted; no layout shift on load
 - [ ] Word budgets met
+- [ ] Every section has an anchor pin and was checked side by side with it
 - [ ] Page rhythm matches the score in DIRECTION.md
 - [ ] Forms, toasts, dialogs, empty and error states are custom-styled and were seen working
 - [ ] 3D and heavy visuals show a still first, pause off-screen and respect reduced motion

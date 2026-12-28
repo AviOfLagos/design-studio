@@ -1,16 +1,18 @@
 # design-studio
 
-A skill for Claude that designs websites the way a studio would: it starts from **a mood board**, yours or one it collects, and never from its defaults.
+A skill for Claude that designs websites the way a studio would: it decides what the site is, builds **a mood board** for it on purpose, and copies its layouts from that board. Never from memory.
 
 ![Lead Engine, Vettika, Suture and Ava Copilot, built with design-studio](examples/showcase.png)
 
 ## Why
 
-Ask an AI for a website and you get the same site everyone gets: a cream background with a serif font, or black with one neon accent, and content chopped into identical cards. design-studio starts from references: your mood board if you have one, or one it collects itself. Then it makes every decision from that board and from what your product actually is.
+Ask an AI for a website and you get the same site everyone gets: a cream background with a serif font, or black with one neon accent, and content chopped into identical cards. That site is the average of everything the AI remembers. design-studio works from references instead: it builds a mood board for your project, you say yes to it, and every section is then copied from a pin on that board, with your colours, words and product in it.
 
 ## What it does
 
-1. **Starts from a mood board.** Paste a Pinterest, Are.na or Figma link, or drop in screenshots. It pulls out the palette, type, framing, density and motifs, and writes them down before it designs anything. No board? It collects one itself from darkmodedesign.com, awwwards.com and Pinterest, tells you what it used, and you can swap in your own at any time.
+1. **Decides the common ground first.** Style, colours, type, how the hero looks, whether the layout is left-aligned or centred, and whether the site leans on widgets, images, video or words. Each one decided from what your product can really show.
+1. **Builds a new mood board on purpose.** It reads your Pinterest boards for your taste, then searches Pinterest, darkmodedesign.com and awwwards.com for 20 to 30 new pins that fit those decisions, cuts the ones that don't agree, and shows you the board before designing.
+1. **Copies from the board, not from memory.** Every section has one pin it follows for layout, spacing and shape. Only the colours, fonts, words, visuals and brand change. It never copies anyone's text, logo or images.
 2. **Gives the product a personality.** A maps product should feel like a map you pan around. A car-tracking product becomes a trip you follow as you scroll. A kids' product uses very little text. A security tool reads like a field manual.
 3. **Paces the page like music.** Every page gets a score: where it builds, where it rests, what repeats and the one surprise. No more pages where every section is the same size.
 4. **Makes real visuals.** Working product widgets instead of screenshots, illustrations drawn in one system, and 3D where it earns its place, each with a fast fallback.
@@ -20,7 +22,10 @@ Ask an AI for a website and you get the same site everyone gets: a cream backgro
 8. **Finds the problems before you build them.** It reads app store reviews, Reddit, X, forums, Stack Overflow and GitHub issues for what users and developers keep running into, and lists the fixes.
 9. **Writes the style guide.** A `DESIGN.md` in your repo, so the next person or agent keeps the design together instead of copying an old page or inventing a new style.
 10. **Helps you build in public, if you want.** One question at the start. Say yes and it drafts posts and points you at the conversations worth joining. It never posts anything itself.
-11. **Builds and checks itself.** Design tokens, light and dark themes, accessibility, SEO, then screenshots at phone and desktop sizes before calling anything done.
+11. **Knows the UX laws by name.** Hick, Fitts, Jakob, Gestalt and the rest, picked per product and checked at the end.
+12. **Builds and checks itself.** Design tokens, light and dark themes, accessibility, SEO, then screenshots at phone and desktop sizes, each section beside the pin it copied.
+
+It loads one phase at a time, so an agent reads only the part it is working on.
 
 ## Built with it
 

@@ -8,14 +8,14 @@ Read everything the user has before searching for anything: PRD, spec, pitch dec
 brand assets, résumé, competitor list. Connected tools (Drive, Notion, GitHub) often hold the real
 brief. Ask for what's missing only if the user is present and the gap is load-bearing.
 
-Then write the frame — product, audience, primary task, trust level, motion budget,
-personality — *before* looking at a single competitor or craft reference. Design fixation is well
+Then write the brief (product, audience, primary task, trust level, motion budget,
+personality and the frame) *before* looking at a single competitor or craft reference. Design fixation is well
 documented: exposure to examples causes designers to reproduce their features unconsciously,
-including their flaws. The frame is what you filter references through, so it has to exist first.
+including their flaws. The brief is what you filter references through, so it has to exist first.
 
-The user's mood board is the exception, and it comes earlier (Phase 0). Fixation on *their* taste is
-the point; it is instruction, not a reference you might over-copy. What fixation warns against is
-reproducing competitors and award winners.
+The project's mood board is different, and it comes earlier (Phase 1): its pins were chosen on
+purpose, from many sources, and the build copies their layouts (`replicate.md`). What fixation warns
+against is drifting into one competitor's or one award winner's look without having chosen it.
 
 ## Competitors
 
