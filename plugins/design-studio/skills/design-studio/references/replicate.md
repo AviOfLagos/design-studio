@@ -58,6 +58,10 @@ Only these:
 - **What people need:** contrast, focus rings, target sizes, reduced motion, and the small-screen
   layout. Access always wins over the anchor.
 
+Three more things outrank the anchor: the page's **word budget** (the anchor's word count is a
+ceiling, not a target), the **frame**, and any rule in this skill's other guides (for example no
+fake browser bar around a widget). Note each such change in the anchor table.
+
 If you want to change something not on this list, the anchor is wrong for the section. Change the
 anchor, not the copy.
 
@@ -83,6 +87,10 @@ Common drift: headline smaller than the anchor's, gaps evened out, an extra row 
 icons added, cards given shadows the anchor does not have, the visual shrunk into a box, centred
 text where the anchor is left-aligned. Agents drift toward their habits; this check is what stops
 it.
+
+Rate each section **close**, **medium** or **loose**, honestly. Medium and loose are not finished:
+go back to the anchor image and fix them, or swap the anchor. A section built from a thumbnail is
+loose by definition: open the pin full size first.
 
 Record the result in the anchor table in `docs/MOODBOARD.md`.
 

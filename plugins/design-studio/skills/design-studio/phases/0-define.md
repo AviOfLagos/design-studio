@@ -38,7 +38,8 @@ people, or only words), because that decides most of the rest.
 | Never | two or three things this site will not have |
 
 Do not pick what the product cannot supply: no image-led frame without images, no widget-led frame
-without a product to show. How to decide each line: `references/moodboard.md` → *The frame*.
+without a product to show. A product not built yet may be widget-led with sample data, marked as
+sample. A frame that says one ground (light only, dark only) means one theme is built. How to decide each line: `references/moodboard.md` → *The frame*.
 
 Write the frame into `docs/BRIEF.md`. It becomes the search list for the mood board and the test
 every reference must pass.

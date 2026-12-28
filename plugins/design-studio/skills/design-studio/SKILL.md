@@ -25,7 +25,7 @@ habit, not from the board.
 
 **Load one part at a time.** This file is the map. Each phase has one short file in `phases/`.
 Open only the phase you are in, do it, meet its exit line, then open the next. A phase file names
-the one or two reference files it needs; open those only then. Do not read ahead and do not read
+the reference files it needs; open each one only when you reach the step that uses it. Do not read ahead and do not read
 everything first.
 
 ## The phases

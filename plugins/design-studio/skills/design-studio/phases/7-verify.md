@@ -1,8 +1,10 @@
 # Phase 7 — Verify
 
 **Screenshot it and read the images**, at **375px mobile and 1440px desktop**, in every theme.
-Check horizontal overflow and console errors on every route. Run `scripts/verify.mjs`, then the
-checklist in `references/verification.md`.
+Check horizontal overflow and console errors on every route. Run `scripts/verify.mjs` if Node and Playwright are
+already there; if not, take the screenshots with whatever browser is to hand (headless Chrome's
+`--screenshot` and `--window-size` work) and do not install anything for it. Then the checklist in
+`references/verification.md`.
 
 - **Against the board:** each section beside its anchor pin. Any difference that is not colour,
   type, words, visuals or brand is drift: fix it.

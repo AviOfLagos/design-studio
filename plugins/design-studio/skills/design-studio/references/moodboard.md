@@ -119,6 +119,9 @@ A new board, made for this product. 20 to 30 pins, every one found by searching 
 If a source shows nothing for a query, change the query to frame or personality words, then move
 on. List the sources that gave nothing.
 
+**Save each kept pin** as a full-size screenshot, `docs/moodboard/pin-<n>.png`. Do not download
+files from the source.
+
 **For each pin write one line:** the link, the slot, the frame line it serves, and exactly what
 will be taken from it ("three-column proof row with one tall card", not "nice layout"). A pin with
 nothing to take is not a pin.

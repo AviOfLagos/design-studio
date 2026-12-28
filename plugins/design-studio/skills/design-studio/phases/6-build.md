@@ -1,6 +1,6 @@
 # Phase 6 — Build
 
-Fill `assets/BUILD-KICKOFF.md` and build, or hand it to another session. Build order: tokens →
+Build it. Fill `assets/BUILD-KICKOFF.md` only when another session or person will do the building. Build order: tokens →
 feedback components → layout shell → content model → routes → page components → visuals → motion →
 metadata. Finish one route completely before starting the next.
 
@@ -10,7 +10,9 @@ metadata. Finish one route completely before starting the next.
    sizes relative to each other, spacing, surface, radius, image ratio.
 2. Build the section to match. Only these change: colours, typeface, words, the visuals (the
    product's own), the brand, and what access and small screens need.
-3. Screenshot the section at the anchor's width, put the two side by side, and fix what drifted.
+3. Screenshot the section at the anchor's width, open it and `docs/moodboard/pin-<n>.png` one
+   after the other (or both in one HTML page), list the differences and fix what drifted. Rate each
+   section close, medium or loose. Only close is finished.
 
 Never copy a reference's text, logo, images, illustrations or characters, and never one site from
 top to bottom.

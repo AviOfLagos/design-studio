@@ -20,7 +20,10 @@ The short form:
    footer, nav). The build copies their layout. `references/replicate.md`.
 
 In the message that shows the board, also ask once whether they want build-in-public help
-(`references/social.md`; it only drafts, never posts).
+(`references/social.md`; it only drafts, never posts). If the user is away, skip that question.
+
+Save a full-size screenshot of every kept pin as `docs/moodboard/pin-<n>.png`. The build and the
+final check need them.
 
 **With no browser tool:** say so, ask for screenshots in one message, and write "No mood board: no
 browser available" in MOODBOARD.md. Never describe a site you did not open.
